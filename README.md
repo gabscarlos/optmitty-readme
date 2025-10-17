@@ -1,7 +1,7 @@
-# ⚙️ Optimitty — Soluções Inteligentes em IoT
+# ⚙️ Optmitty — Soluções Inteligentes em IoT
 
 <div align="center">
-  <img src="https://github.com/gabscarlos/optimitty-readme/raw/main/.gitassets/1.png" width="350" />
+  <img src="https://github.com/gabscarlos/optmitty-readme/raw/main/.gitassets/1.png" width="350" />
 </div>
 
 <div align="center">
@@ -18,7 +18,7 @@
 
 ## 🧠 Sobre o projeto  
 
-A **Optimitty** é uma empresa especializada em **soluções de Internet das Coisas (IoT)**, **automação** e **inteligência artificial aplicada**.
+A **Optmitty** é uma empresa especializada em **soluções de Internet das Coisas (IoT)**, **automação** e **inteligência artificial aplicada**.
 
 A plataforma da Optimitty foi desenvolvida com **Next.js**, **React**, **TypeScript** e **Tailwind CSS**, proporcionando uma **interface moderna, leve e responsiva**.  
 
@@ -38,16 +38,16 @@ Nos bastidores, a empresa conta com um **agente de IA desenvolvido com n8n**, co
 ---
 
 <div align="center">
-  <img src="https://github.com/gabscarlos/optimitty-readme/raw/main/.gitassets/2.png" width="80%" />
+  <img src="https://github.com/gabscarlos/optmitty-readme/raw/main/.gitassets/2.png" width="80%" />
   <br><br>
-  <img src="https://github.com/gabscarlos/optimitty-readme/raw/main/.gitassets/3.png" width="80%" />
+  <img src="https://github.com/gabscarlos/optmitty-readme/raw/main/.gitassets/3.png" width="80%" />
 </div>
 
 ---
 
 ## 🚀 Explore agora  
 
-👉 **[Acesse o site da Optimitty](https://optimitty.com.br)** 
+👉 **[Acesse o site da Optimitty](https://optmitty.com.br)** 
 
 ---
 
